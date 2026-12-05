@@ -1,0 +1,3 @@
+import {head} from "../modules/app-information.js";
+export function renderAnalytics(el){el.innerHTML=`${head("Platform analytics","Measure usage, build success, revenue and customer activity.")}<div class="stats-grid">${metric("New customers")}${metric("Build success rate")}${metric("Active projects")}${metric("Monthly revenue")}</div><section class="panel"><h2>Analytics data</h2><div class="empty-state compact"><p>Charts will populate when the analytics API returns verified platform metrics.</p></div></section>`;}
+function metric(x){return `<article class="stat-card"><div><small>${x}</small><strong>—</strong><small>Awaiting analytics API</small></div></article>`;}
